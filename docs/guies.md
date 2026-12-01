@@ -8,9 +8,13 @@ Cada guia explica una ferramenta pas a pas: com crear el compte, què pots fer a
 | ✨ **Gemini** | Assistent de Google, connectat amb Docs i Drive; Gems | 1, 2 i 3 | [PDF](pdf/Guia_Gemini.pdf){target="_blank" rel="noopener"} |
 | 🧡 **Claude** | Redacció acurada, documents llargs i creació de fitxers; Projectes | 1, 2 i 3 | [PDF](pdf/Guia_Claude.pdf){target="_blank" rel="noopener"} |
 | 🪟 **Copilot** | Assistent de Microsoft, amb el compte de docent | 1 i 3 | [PDF](pdf/Guia_Copilot.pdf){target="_blank" rel="noopener"} |
+| 🖼️ **Generadors d'imatge** | Il·lustracions per a fitxes i cartells (Gemini, ChatGPT, Canva, Copilot) | 3 | [PDF](pdf/Guia_Generadors_imatge.pdf){target="_blank" rel="noopener"} |
+| 🧭 **Napkin** | Esquemes i infografies editables a partir d'un text | 3 | [PDF](pdf/Guia_Napkin.pdf){target="_blank" rel="noopener"} |
+| 🖥️ **Gamma** | Presentacions a partir d'un guió | 3 | [PDF](pdf/Guia_Gamma.pdf){target="_blank" rel="noopener"} |
+| 🎨 **Canva** | Disseny: presentacions, cartells i imatges amb IA | 3 | [PDF](pdf/Guia_Canva.pdf){target="_blank" rel="noopener"} |
 
 <!-- Guies que s'afigen en sessions posteriors:
-     S3: Generadors d'imatge, Napkin, Gamma, Canva · S4: NotebookLM, PartyRock ·
+     S4: NotebookLM, PartyRock ·
      S5: Kahoot, Blooket, Google Forms i Moodle (GIFT) -->
 
 !!! info "Recopilació de prompts"
